@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "82463643221",
+    "project_id": "persia-community",
+    "storage_bucket": "persia-community.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:82463643221:android:8eba58a743c5b35d56e6dc",
+        "android_client_info": {
+          "package_name": "com.example.persia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhkunYNjfeZIYMcrUYPnK8NH1-jad5utI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
